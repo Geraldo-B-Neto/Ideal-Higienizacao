@@ -23,7 +23,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); overflow-x: hidden; } /* reserva p/ navegadores sem overflow: clip (iOS < 16) */
 html.menu-open { overflow: hidden; }
 
 body {
@@ -253,6 +253,8 @@ em {
   justify-content: center;
   gap: 4px;
   padding: 90px 32px 40px;
+  overflow-x: hidden;
+  overflow-y: auto;
   background: var(--ink);
   color: var(--bg);
   opacity: 0;
@@ -278,7 +280,7 @@ em {
 .menu-open .nav > :nth-child(5) { transition-delay: .25s; }
 .nav-link:hover, .nav-link[aria-current] { color: var(--green); }
 
-.submenu { display: flex; gap: 16px; padding: 2px 0 10px; }
+.submenu { display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 2px 0 10px; }
 .submenu a {
   font-size: 13px;
   letter-spacing: .06em;
@@ -516,6 +518,7 @@ em {
 .story .title { margin-bottom: 20px; }
 
 .story-sticky {
+  position: -webkit-sticky;
   position: sticky;
   top: calc(var(--header-h) - 4px);
   z-index: 2;
@@ -532,7 +535,7 @@ em {
   background: linear-gradient(var(--bg), rgba(248, 249, 247, 0));
   pointer-events: none;
 }
-.story-visual { width: 48%; margin-inline: auto; }
+.story-visual { width: 60%; margin-inline: auto; }
 
 .story-hex { position: relative; aspect-ratio: 0.866; }
 .story-hex { overflow: hidden; background: var(--gray); }
@@ -583,7 +586,7 @@ em {
 
 .story-steps { position: relative; z-index: 1; }
 .story-step {
-  min-height: 52vh;
+  min-height: 78vh;                      /* no celular, a imagem fica presa enquanto cada passo passa */
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -1336,6 +1339,7 @@ em {
   .header-cta { height: 46px; padding: 0 22px; font-size: 14px; }
   .nav {
     position: static;
+    overflow: visible;
     flex-direction: row;
     align-items: center;
     gap: 30px;
@@ -1628,3 +1632,6 @@ em {
   .compare-chip { font-size: 13px; padding: 8px 16px; }
   .story-caption { display: block; font-size: 12px; padding: 7px 16px; }
 }
+
+/* o anel decorativo do topo dos serviços não pode alargar a página no celular */
+.svc-hero { overflow-x: clip; }
