@@ -1,0 +1,616 @@
+[
+  {
+    "_id": "siteSettings",
+    "_type": "siteSettings",
+    "whatsapp": "5534988385543",
+    "phoneDisplay": "(34) 98838-5543",
+    "address": "Patrocínio (MG) e região",
+    "instagram": "https://instagram.com/ideal_hig",
+    "stats": [
+      {
+        "_key": "82a37285-9f8",
+        "_type": "stat",
+        "value": 9,
+        "prefix": "",
+        "decimals": 0,
+        "label": "tipos de serviço"
+      },
+      {
+        "_key": "4f84e081-b28",
+        "_type": "stat",
+        "value": 3000,
+        "prefix": "+",
+        "decimals": 0,
+        "label": "seguidores no Instagram"
+      },
+      {
+        "_key": "96190ac8-a78",
+        "_type": "stat",
+        "value": 0,
+        "prefix": "R$ ",
+        "decimals": 0,
+        "label": "para fazer o orçamento"
+      }
+    ],
+    "processSteps": [
+      {
+        "_key": "96d38b01-80d",
+        "_type": "processStep",
+        "title": "Orçamento pela foto",
+        "description": "Você manda uma foto da peça no WhatsApp e recebe o orçamento grátis."
+      },
+      {
+        "_key": "92f3f29e-eed",
+        "_type": "processStep",
+        "title": "Pré-tratamento",
+        "description": "Aspiramos e aplicamos o produto certo para cada caso: manchas, xixi, mofo ou mau cheiro."
+      },
+      {
+        "_key": "eac7f292-f4a",
+        "_type": "processStep",
+        "title": "Higienização e extração",
+        "description": "A extratora puxa a sujeira, os ácaros e os fungos lá do fundo das fibras."
+      },
+      {
+        "_key": "e488f6e8-a06",
+        "_type": "processStep",
+        "title": "Secagem",
+        "description": "O sofá seca em 8 a 12 horas e volta para a rotina limpo e cheiroso."
+      }
+    ]
+  },
+  {
+    "_id": "aboutPage",
+    "_type": "aboutPage",
+    "summary": "Somos especialistas em higienização de estofados, tapetes, cortinas, colchões e bancos de veículos. Atendemos Patrocínio (MG) e região, em casas e empresas, com equipe uniformizada e equipamento profissional.",
+    "checks": [
+      "Equipe uniformizada",
+      "Atendemos casas e empresas",
+      "Orçamento grátis pelo WhatsApp"
+    ],
+    "lead": "Levamos saúde e conforto para o seu lar: higienização profissional de estofados, tapetes e cortinas em Patrocínio (MG) e região.",
+    "timeline": [
+      {
+        "_key": "d364e709-cbf",
+        "_type": "timelineItem",
+        "year": "Passo 1",
+        "title": "Você manda uma foto",
+        "text": "Pelo WhatsApp (34) 98838-5543 ou pelo Instagram @ideal_hig."
+      },
+      {
+        "_key": "61c166a5-f93",
+        "_type": "timelineItem",
+        "year": "Passo 2",
+        "title": "Orçamento grátis",
+        "text": "Avaliamos a peça pela foto e respondemos com o valor."
+      },
+      {
+        "_key": "cfb26a46-fe9",
+        "_type": "timelineItem",
+        "year": "Passo 3",
+        "title": "Mãos à obra",
+        "text": "Higienizamos sofás e cadeiras no local. Tapetes, buscamos e devolvemos limpos e embalados; cortinas, retiramos e reinstalamos."
+      },
+      {
+        "_key": "f58ef584-37f",
+        "_type": "timelineItem",
+        "year": "Passo 4",
+        "title": "Pronto para usar",
+        "text": "O sofá seca em 8 a 12 horas. Para manter, o indicado é repetir a cada 6 meses."
+      }
+    ],
+    "values": [
+      {
+        "_key": "a996eff2-0ba",
+        "_type": "valueItem",
+        "title": "Cuidado",
+        "text": "Tratamos cada peça como se fosse da nossa casa."
+      },
+      {
+        "_key": "a77941eb-ffe",
+        "_type": "valueItem",
+        "title": "Transparência",
+        "text": "Orçamento grátis e claro, feito a partir da foto da peça."
+      },
+      {
+        "_key": "9a70c1b4-e9d",
+        "_type": "valueItem",
+        "title": "Pontualidade",
+        "text": "Chegamos no horário combinado e respeitamos a sua rotina."
+      }
+    ]
+  },
+  {
+    "_type": "service",
+    "name": "Estofados",
+    "slug": {
+      "_type": "slug",
+      "current": "estofados"
+    },
+    "number": "01",
+    "order": 1,
+    "shortDescription": "Sofás, poltronas e cadeiras",
+    "lead": "Higienização profissional contra ácaros, fungos, mofo e mau cheiro, com remoção de manchas. O seu sofá volta a ter cara e cheiro de novo.",
+    "types": [
+      {
+        "_key": "ae9478d4-6e0",
+        "_type": "titledText",
+        "title": "Sofás",
+        "description": "Higienização completa, do assento ao encosto."
+      },
+      {
+        "_key": "cb57a1da-637",
+        "_type": "titledText",
+        "title": "Poltronas",
+        "description": "Peças de leitura, decorativas e de recepção."
+      },
+      {
+        "_key": "1e1358e6-5a5",
+        "_type": "titledText",
+        "title": "Cadeiras",
+        "description": "Assentos e encostos estofados, em casa ou na empresa."
+      },
+      {
+        "_key": "3e6c508b-ec5",
+        "_type": "titledText",
+        "title": "Manchas e odores",
+        "description": "Produtos específicos para xixi, mofo e até rabisco de caneta."
+      }
+    ],
+    "benefits": [
+      "Sem ácaros, fungos e mofo",
+      "Fim do mau cheiro",
+      "Pronto para usar em 8 a 12 horas"
+    ],
+    "faq": [
+      {
+        "_key": "8748d078-ae0",
+        "_type": "faqItem",
+        "question": "Quanto tempo o sofá leva para secar?",
+        "answer": "De 8 a 12 horas após a limpeza."
+      },
+      {
+        "_key": "763055a4-1ee",
+        "_type": "faqItem",
+        "question": "De quanto em quanto tempo devo higienizar?",
+        "answer": "O indicado é a cada 6 meses ou, no mínimo, uma vez por ano."
+      },
+      {
+        "_key": "12ff1364-151",
+        "_type": "faqItem",
+        "question": "Tem solução para mau cheiro?",
+        "answer": "Sim. Trabalhamos com produtos bactericidas e fungicidas que eliminam odores, e temos produtos específicos para xixi, mofo e manchas."
+      },
+      {
+        "_key": "35b8143c-ea7",
+        "_type": "faqItem",
+        "question": "Como faço um orçamento?",
+        "answer": "Mande uma foto da peça pelo WhatsApp (34) 98838-5543 ou pelo Instagram @ideal_hig. O orçamento é grátis."
+      }
+    ]
+  },
+  {
+    "_type": "service",
+    "name": "Tapetes",
+    "slug": {
+      "_type": "slug",
+      "current": "tapetes"
+    },
+    "number": "02",
+    "order": 2,
+    "shortDescription": "Buscamos e entregamos embalado",
+    "resultCaption": "Tapete persa: à esquerda, antes; à direita, depois.",
+    "lead": "Buscamos o seu tapete, higienizamos e devolvemos limpo e embalado, sem os ácaros, a poeira fina e os odores presos nas fibras.",
+    "types": [
+      {
+        "_key": "2667f7bf-484",
+        "_type": "titledText",
+        "title": "Sala e passadeiras",
+        "description": "Os do dia a dia, que mais acumulam poeira."
+      },
+      {
+        "_key": "8760e08a-157",
+        "_type": "titledText",
+        "title": "Persa e oriental",
+        "description": "Cuidado com fibras e cores delicadas."
+      },
+      {
+        "_key": "357d015d-c27",
+        "_type": "titledText",
+        "title": "Shaggy e pelo alto",
+        "description": "Lavagem com máquina e extração entre os fios longos."
+      },
+      {
+        "_key": "1f867ffa-87b",
+        "_type": "titledText",
+        "title": "Busca e entrega",
+        "description": "Você recebe o tapete de volta limpo e embalado."
+      }
+    ],
+    "benefits": [
+      "Menos crises de alergia e rinite",
+      "Cores mais vivas",
+      "Você não precisa carregar nada"
+    ],
+    "faq": [
+      {
+        "_key": "b7c5b247-c0c",
+        "_type": "faqItem",
+        "question": "Vocês buscam o tapete?",
+        "answer": "Sim. Buscamos, higienizamos e entregamos limpo e embalado."
+      },
+      {
+        "_key": "6b7cea2e-f71",
+        "_type": "faqItem",
+        "question": "Como o tapete seca?",
+        "answer": "Em suporte próprio de secagem, antes de voltar embalado para você."
+      },
+      {
+        "_key": "d6ea45bf-315",
+        "_type": "faqItem",
+        "question": "De quanto em quanto tempo devo higienizar?",
+        "answer": "O indicado é a cada 6 meses ou, no mínimo, uma vez por ano."
+      },
+      {
+        "_key": "8e7cfb2b-118",
+        "_type": "faqItem",
+        "question": "Como faço um orçamento?",
+        "answer": "Mande uma foto da peça pelo WhatsApp (34) 98838-5543 ou pelo Instagram @ideal_hig. O orçamento é grátis."
+      }
+    ]
+  },
+  {
+    "_type": "service",
+    "name": "Cortinas",
+    "slug": {
+      "_type": "slug",
+      "current": "cortinas"
+    },
+    "number": "03",
+    "order": 3,
+    "shortDescription": "Com retirada e reinstalação",
+    "lead": "Cortinas acumulam poeira o ano todo. Retiramos, higienizamos e reinstalamos, e o ambiente volta a ter ar limpo e leveza.",
+    "types": [
+      {
+        "_key": "f3c1a957-824",
+        "_type": "titledText",
+        "title": "Voil e tecidos leves",
+        "description": "Cuidado com tramas finas e transparentes."
+      },
+      {
+        "_key": "a80e21af-8eb",
+        "_type": "titledText",
+        "title": "Tecido e linho",
+        "description": "Peças pesadas e de caimento estruturado."
+      },
+      {
+        "_key": "7601c61a-ae5",
+        "_type": "titledText",
+        "title": "Blackout",
+        "description": "Limpeza que preserva a camada de bloqueio."
+      },
+      {
+        "_key": "e4cdba23-fc5",
+        "_type": "titledText",
+        "title": "Retirada e reinstalação",
+        "description": "A gente tira do trilho e coloca de volta."
+      }
+    ],
+    "benefits": [
+      "Menos poeira no ar",
+      "Mais luz e cor no ambiente",
+      "Sem trabalho de tirar e recolocar"
+    ],
+    "faq": [
+      {
+        "_key": "a5bdbcb1-89d",
+        "_type": "faqItem",
+        "question": "Preciso tirar a cortina do trilho?",
+        "answer": "Não. Nós retiramos, higienizamos e reinstalamos."
+      },
+      {
+        "_key": "012bc2aa-123",
+        "_type": "faqItem",
+        "question": "De quanto em quanto tempo devo higienizar?",
+        "answer": "O indicado é a cada 6 meses ou, no mínimo, uma vez por ano."
+      },
+      {
+        "_key": "4bacfb59-b0b",
+        "_type": "faqItem",
+        "question": "Como faço um orçamento?",
+        "answer": "Mande uma foto da peça pelo WhatsApp (34) 98838-5543 ou pelo Instagram @ideal_hig. O orçamento é grátis."
+      }
+    ]
+  },
+  {
+    "_type": "service",
+    "name": "Colchões",
+    "slug": {
+      "_type": "slug",
+      "current": "colchoes"
+    },
+    "number": "04",
+    "order": 4,
+    "shortDescription": "Contra ácaros, bactérias e fungos",
+    "resultCaption": "À esquerda, antes; à direita, depois.",
+    "lead": "Você passa um terço da vida na cama. Higienizamos o colchão contra ácaros, bactérias e fungos, com extratora profissional.",
+    "types": [
+      {
+        "_key": "bf790fdc-6a4",
+        "_type": "titledText",
+        "title": "Solteiro e casal",
+        "description": "Tampo e laterais higienizados."
+      },
+      {
+        "_key": "8205258a-8fd",
+        "_type": "titledText",
+        "title": "Queen e king",
+        "description": "Os tamanhos maiores, com o mesmo cuidado."
+      },
+      {
+        "_key": "465b7da6-009",
+        "_type": "titledText",
+        "title": "Manchas",
+        "description": "Tratamento com o produto indicado para cada mancha."
+      },
+      {
+        "_key": "0d1cf25a-856",
+        "_type": "titledText",
+        "title": "Odores",
+        "description": "Produtos específicos para xixi e mofo."
+      }
+    ],
+    "benefits": [
+      "Noites com menos alergia",
+      "Sem ácaros, bactérias e fungos",
+      "Colchão com cheiro de limpo"
+    ],
+    "faq": [
+      {
+        "_key": "7e1347d5-0b1",
+        "_type": "faqItem",
+        "question": "Tem solução para mau cheiro?",
+        "answer": "Sim. Trabalhamos com produtos bactericidas e fungicidas que eliminam odores, e temos produtos específicos para xixi, mofo e manchas."
+      },
+      {
+        "_key": "c87dd60b-689",
+        "_type": "faqItem",
+        "question": "De quanto em quanto tempo devo higienizar?",
+        "answer": "O indicado é a cada 6 meses ou, no mínimo, uma vez por ano."
+      },
+      {
+        "_key": "244f1c4d-aaf",
+        "_type": "faqItem",
+        "question": "Como faço um orçamento?",
+        "answer": "Mande uma foto da peça pelo WhatsApp (34) 98838-5543 ou pelo Instagram @ideal_hig. O orçamento é grátis."
+      }
+    ]
+  },
+  {
+    "_type": "service",
+    "name": "Veículos",
+    "slug": {
+      "_type": "slug",
+      "current": "veiculos"
+    },
+    "number": "05",
+    "order": 5,
+    "shortDescription": "Bancos de carro e vans",
+    "resultCaption": "Banco de carro: à esquerda, antes; à direita, depois.",
+    "lead": "Bancos e interior do carro ou da van higienizados, sem cheiro de mofo, sem sujeira acumulada e sem as manchas do dia a dia.",
+    "types": [
+      {
+        "_key": "8d4d2dc0-352",
+        "_type": "titledText",
+        "title": "Bancos de carro",
+        "description": "Assentos e encostos de tecido."
+      },
+      {
+        "_key": "d4938aa3-de6",
+        "_type": "titledText",
+        "title": "Vans",
+        "description": "Todas as fileiras de bancos."
+      },
+      {
+        "_key": "b30795f0-6b2",
+        "_type": "titledText",
+        "title": "Higienização interna",
+        "description": "O interior do veículo, além dos bancos."
+      },
+      {
+        "_key": "91b7548d-21e",
+        "_type": "titledText",
+        "title": "Manchas e odores",
+        "description": "Produtos bactericidas e fungicidas."
+      }
+    ],
+    "benefits": [
+      "Interior sem mau cheiro",
+      "Bancos com cara de novos",
+      "Mais conforto nas viagens"
+    ],
+    "faq": [
+      {
+        "_key": "9ac9c091-2aa",
+        "_type": "faqItem",
+        "question": "Vocês atendem vans?",
+        "answer": "Sim. Fazemos bancos e higienização interna, inclusive de vans."
+      },
+      {
+        "_key": "058b89b9-0dc",
+        "_type": "faqItem",
+        "question": "Tem solução para mau cheiro?",
+        "answer": "Sim. Trabalhamos com produtos bactericidas e fungicidas que eliminam odores, e temos produtos específicos para xixi, mofo e manchas."
+      },
+      {
+        "_key": "21cd36c8-fd1",
+        "_type": "faqItem",
+        "question": "Como faço um orçamento?",
+        "answer": "Mande uma foto da peça pelo WhatsApp (34) 98838-5543 ou pelo Instagram @ideal_hig. O orçamento é grátis."
+      }
+    ]
+  },
+  {
+    "_type": "service",
+    "name": "Couro",
+    "slug": {
+      "_type": "slug",
+      "current": "couro"
+    },
+    "number": "06",
+    "order": 6,
+    "shortDescription": "Limpeza e hidratação",
+    "resultCaption": "No mesmo assento: à esquerda, depois; à direita, antes.",
+    "resultReversed": true,
+    "lead": "Sofá de couro pede cuidado próprio: limpamos sem agredir o material e hidratamos para manter o toque macio.",
+    "types": [
+      {
+        "_key": "f660d92e-937",
+        "_type": "titledText",
+        "title": "Sofás de couro",
+        "description": "Assento, encosto e braços."
+      },
+      {
+        "_key": "e94658c6-d4d",
+        "_type": "titledText",
+        "title": "Poltronas de couro",
+        "description": "Peças de sala e de escritório."
+      },
+      {
+        "_key": "ce85c71c-eee",
+        "_type": "titledText",
+        "title": "Limpeza",
+        "description": "Remove a sujeira acumulada e devolve a cor."
+      },
+      {
+        "_key": "62592acd-9f0",
+        "_type": "titledText",
+        "title": "Hidratação",
+        "description": "Ajuda a manter o couro macio."
+      }
+    ],
+    "benefits": [
+      "Couro limpo e com cor uniforme",
+      "Toque macio",
+      "Mais vida para o móvel"
+    ],
+    "faq": [
+      {
+        "_key": "7d09df21-a96",
+        "_type": "faqItem",
+        "question": "Por que hidratar o couro?",
+        "answer": "A hidratação ajuda a manter o couro macio e a evitar que ele resseque."
+      },
+      {
+        "_key": "21fe4e5a-ae7",
+        "_type": "faqItem",
+        "question": "De quanto em quanto tempo devo higienizar?",
+        "answer": "O indicado é a cada 6 meses ou, no mínimo, uma vez por ano."
+      },
+      {
+        "_key": "c4dd9f39-1a1",
+        "_type": "faqItem",
+        "question": "Como faço um orçamento?",
+        "answer": "Mande uma foto da peça pelo WhatsApp (34) 98838-5543 ou pelo Instagram @ideal_hig. O orçamento é grátis."
+      }
+    ]
+  },
+  {
+    "_type": "service",
+    "name": "Impermeabilização",
+    "slug": {
+      "_type": "slug",
+      "current": "impermeabilizacao"
+    },
+    "number": "07",
+    "order": 7,
+    "shortDescription": "Proteção contra líquidos",
+    "resultCaption": "Teste: o líquido derramado fica em gotas sobre o tecido.",
+    "lead": "Depois da higienização, a impermeabilização protege o tecido: o líquido derramado fica em gotas na superfície e dá tempo de limpar antes de manchar.",
+    "types": [
+      {
+        "_key": "151eb743-570",
+        "_type": "titledText",
+        "title": "Sofás",
+        "description": "Proteção para a peça mais usada da casa."
+      },
+      {
+        "_key": "cb114200-3c4",
+        "_type": "titledText",
+        "title": "Poltronas e cadeiras",
+        "description": "Inclusive as de jantar, campeãs de respingo."
+      },
+      {
+        "_key": "92fcb53a-599",
+        "_type": "titledText",
+        "title": "Casa com crianças",
+        "description": "Suco e café derramados ficam na superfície."
+      },
+      {
+        "_key": "ff0ed18c-098",
+        "_type": "titledText",
+        "title": "Casa com pets",
+        "description": "Mais tempo para limpar antes de manchar."
+      }
+    ],
+    "benefits": [
+      "Menos manchas no dia a dia",
+      "Mais tranquilidade com crianças e pets",
+      "Limpeza mais fácil"
+    ],
+    "faq": [
+      {
+        "_key": "ccfff1c0-988",
+        "_type": "faqItem",
+        "question": "Como funciona?",
+        "answer": "Aplicamos a proteção no tecido limpo. O líquido derramado fica em gotas na superfície, em vez de penetrar."
+      },
+      {
+        "_key": "9f887913-b3e",
+        "_type": "faqItem",
+        "question": "Serve para qualquer tecido?",
+        "answer": "Avaliamos o tecido no orçamento antes de indicar a impermeabilização."
+      },
+      {
+        "_key": "8919da67-263",
+        "_type": "faqItem",
+        "question": "Como faço um orçamento?",
+        "answer": "Mande uma foto da peça pelo WhatsApp (34) 98838-5543 ou pelo Instagram @ideal_hig. O orçamento é grátis."
+      }
+    ]
+  },
+  {
+    "_type": "testimonial",
+    "name": "Elisa Dias",
+    "source": "Avaliação 5 estrelas no Google",
+    "quote": "Serviço excelente, profissionalismo, pontualidade… Super recomendo. Nota 10.",
+    "order": 1
+  },
+  {
+    "_type": "testimonial",
+    "name": "Cliente",
+    "source": "Depoimento por mensagem",
+    "quote": "Estou encantada com o seu serviço, meu sofá está parecendo novo… nem parece ser o mesmo sofá, sem falar do cheiro delicioso.",
+    "order": 2
+  },
+  {
+    "_type": "tip",
+    "text": "Higienize o sofá a cada 6 meses ou, no mínimo, uma vez por ano.",
+    "order": 1
+  },
+  {
+    "_type": "tip",
+    "text": "Agende cedo: depois da limpeza, o sofá leva de 8 a 12 horas para secar.",
+    "order": 2
+  },
+  {
+    "_type": "tip",
+    "text": "Xixi, mofo ou rabisco de caneta? Existe um produto certo para cada caso.",
+    "order": 3
+  },
+  {
+    "_type": "tip",
+    "text": "Orçamento grátis: mande uma foto do estofado pelo WhatsApp.",
+    "order": 4
+  }
+]
